@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "auth-service",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^7.8.7"
+  }
+}

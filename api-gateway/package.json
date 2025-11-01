@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "api-gateway",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "http-proxy-middleware": "^2.0.9",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^7.0.0"
+  }
+}
