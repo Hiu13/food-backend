@@ -82,3 +82,5 @@ Shared middleware copied: 0 files
 To run:
 1. Inspect each service, update server.js and package.json dependencies.
 2. Run `docker-compose up --build` from the microservices folder (requires Docker).
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"

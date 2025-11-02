@@ -11,14 +11,17 @@ app.use(cors({
   allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
-app.use(express.json());
-
 // ===== Định tuyến đến từng service =====
 
 // 🔐 Auth service
 app.use("/api/auth", createProxyMiddleware({
   target: "http://auth-service:5001",
-  changeOrigin: true
+  changeOrigin: true,
+}));
+
+app.use("/api/user", createProxyMiddleware({
+  target: "http://auth-service:5001",
+  changeOrigin: true,
 }));
 
 // 🍔 Food service
